@@ -1,5 +1,5 @@
 import { Geist, Geist_Mono } from "next/font/google"
-
+import { TooltipProvider } from "@/components/ui/tooltip";
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
 import { cn } from "@/lib/utils";
@@ -22,9 +22,11 @@ export default function RootLayout({
       suppressHydrationWarning
       className={cn("antialiased", fontMono.variable, "font-sans", geist.variable)}
     >
+      <TooltipProvider >
       <body>
         <ThemeProvider>{children}</ThemeProvider>
       </body>
+      </TooltipProvider>
     </html>
   )
 }
