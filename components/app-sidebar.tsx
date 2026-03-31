@@ -26,7 +26,7 @@ import {
   BarChart3Icon,
 } from "lucide-react"
 
-const data = {
+export const data = {
   user: {
     name: "Admin",
     email: "admin@store.com",
@@ -34,9 +34,9 @@ const data = {
   },
   teams: [
     {
-      name: "My Store",
+      name: "VEENPOS",
       logo: <StoreIcon />,
-      plan: "Pro",
+      plan: "POS",
     },
   ],
   navMain: [
